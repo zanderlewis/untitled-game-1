@@ -1,0 +1,463 @@
+{
+  "stage": {
+    "costumes": [
+      {
+        "name": "backdrop1",
+        "file": "stage/00_backdrop1.svg",
+        "center": [
+          0,
+          0
+        ]
+      },
+      {
+        "name": "Checkers",
+        "file": "stage/01_checkers.svg",
+        "center": [
+          0,
+          0
+        ]
+      }
+    ],
+    "sounds": [
+      {
+        "name": "Factory.flp",
+        "file": "stage/00_factory_flp.mp3"
+      }
+    ]
+  },
+  "pinky": {
+    "costumes": [
+      {
+        "name": "hitbox",
+        "file": "pinky/00_hitbox.svg",
+        "center": [
+          6.675497999999891,
+          0
+        ]
+      },
+      {
+        "name": "Stand_1",
+        "file": "pinky/01_stand_1.png",
+        "center": [
+          29,
+          44
+        ]
+      },
+      {
+        "name": "Walk_1",
+        "file": "pinky/02_walk_1.png",
+        "center": [
+          29,
+          44
+        ]
+      },
+      {
+        "name": "Walk_2",
+        "file": "pinky/03_walk_2.png",
+        "center": [
+          29,
+          44
+        ]
+      },
+      {
+        "name": "Walk_3",
+        "file": "pinky/04_walk_3.png",
+        "center": [
+          29,
+          44
+        ]
+      },
+      {
+        "name": "Walk_4",
+        "file": "pinky/05_walk_4.png",
+        "center": [
+          29,
+          44
+        ]
+      },
+      {
+        "name": "Jump_1",
+        "file": "pinky/06_jump_1.png",
+        "center": [
+          29,
+          44
+        ]
+      },
+      {
+        "name": "Fall_1",
+        "file": "pinky/07_fall_1.png",
+        "center": [
+          29,
+          46
+        ]
+      },
+      {
+        "name": "Sleep_1",
+        "file": "pinky/08_sleep_1.png",
+        "center": [
+          29,
+          32
+        ]
+      },
+      {
+        "name": "Shoot_1",
+        "file": "pinky/09_shoot_1.png",
+        "center": [
+          29,
+          20
+        ]
+      },
+      {
+        "name": "costume1",
+        "file": "pinky/10_costume1.png",
+        "center": [
+          4,
+          4
+        ]
+      }
+    ],
+    "sounds": [
+      {
+        "name": "meow",
+        "file": "pinky/00_meow.wav"
+      },
+      {
+        "name": "Boing 4",
+        "file": "pinky/01_boing_4.wav"
+      },
+      {
+        "name": "Water Drop",
+        "file": "pinky/02_water_drop.wav"
+      }
+    ]
+  },
+  "robot": {
+    "costumes": [
+      {
+        "name": "Walk1",
+        "file": "robot/00_walk1.png",
+        "center": [
+          360,
+          225
+        ]
+      },
+      {
+        "name": "Walk2",
+        "file": "robot/01_walk2.png",
+        "center": [
+          360,
+          225
+        ]
+      },
+      {
+        "name": "Idle",
+        "file": "robot/02_idle.png",
+        "center": [
+          270,
+          225
+        ]
+      },
+      {
+        "name": "Shoot1",
+        "file": "robot/03_shoot1.png",
+        "center": [
+          270,
+          225
+        ]
+      },
+      {
+        "name": "Shoot2",
+        "file": "robot/04_shoot2.png",
+        "center": [
+          315,
+          247
+        ]
+      },
+      {
+        "name": "costume1",
+        "file": "robot/05_costume1.svg",
+        "center": [
+          24.344286124351243,
+          11.841435296406218
+        ]
+      }
+    ],
+    "sounds": [
+      {
+        "name": "Squawk",
+        "file": "robot/00_squawk.wav"
+      },
+      {
+        "name": "Shotgun 1",
+        "file": "robot/01_shotgun_1.wav"
+      }
+    ]
+  },
+  "level": {
+    "costumes": [
+      {
+        "name": "costume1",
+        "file": "level/00_costume1.png",
+        "center": [
+          479,
+          -38
+        ]
+      },
+      {
+        "name": "pixil-frame-0(9)",
+        "file": "level/01_pixil-frame-0_9.png",
+        "center": [
+          32,
+          32
+        ]
+      },
+      {
+        "name": "pixil-frame-0(10)",
+        "file": "level/02_pixil-frame-0_10.png",
+        "center": [
+          480,
+          240
+        ]
+      },
+      {
+        "name": "_1470040e-86e9-4af9-9920-23e185619065",
+        "file": "level/03_1470040e-86e9-4af9-9920-23e185619065.jpg",
+        "center": [
+          480,
+          320
+        ]
+      }
+    ],
+    "sounds": []
+  },
+  "cameracontrol": {
+    "costumes": [
+      {
+        "name": "costume1",
+        "file": "cameracontrol/00_costume1.svg",
+        "center": [
+          0,
+          0
+        ]
+      }
+    ],
+    "sounds": []
+  },
+  "bg": {
+    "costumes": [
+      {
+        "name": "pixil-frame-0(10)",
+        "file": "bg/00_pixil-frame-0_10.svg",
+        "center": [
+          499.999999999999,
+          249.99999999999997
+        ]
+      },
+      {
+        "name": "image(1)",
+        "file": "bg/01_image_1.svg",
+        "center": [
+          359.999538888399,
+          179.99999999999955
+        ]
+      }
+    ],
+    "sounds": []
+  },
+  "realcursorpos": {
+    "costumes": [
+      {
+        "name": "costume1",
+        "file": "realcursorpos/00_costume1.svg",
+        "center": [
+          2.6179245283018986,
+          2.61792452830187
+        ]
+      }
+    ],
+    "sounds": [
+      {
+        "name": "Water Drop",
+        "file": "realcursorpos/00_water_drop.wav"
+      }
+    ]
+  },
+  "explode": {
+    "costumes": [
+      {
+        "name": "pixil-gif-drawing(1)",
+        "file": "explode/00_pixil-gif-drawing_1.png",
+        "center": [
+          360,
+          360
+        ]
+      },
+      {
+        "name": "pixil-gif-drawing(1)2",
+        "file": "explode/01_pixil-gif-drawing_1_2.png",
+        "center": [
+          360,
+          360
+        ]
+      },
+      {
+        "name": "pixil-gif-drawing(1)3",
+        "file": "explode/02_pixil-gif-drawing_1_3.png",
+        "center": [
+          360,
+          360
+        ]
+      },
+      {
+        "name": "pixil-gif-drawing(1)4",
+        "file": "explode/03_pixil-gif-drawing_1_4.png",
+        "center": [
+          360,
+          360
+        ]
+      },
+      {
+        "name": "pixil-gif-drawing(1)5",
+        "file": "explode/04_pixil-gif-drawing_1_5.png",
+        "center": [
+          360,
+          360
+        ]
+      },
+      {
+        "name": "pixil-gif-drawing(1)6",
+        "file": "explode/05_pixil-gif-drawing_1_6.png",
+        "center": [
+          360,
+          360
+        ]
+      },
+      {
+        "name": "pixil-gif-drawing(1)7",
+        "file": "explode/06_pixil-gif-drawing_1_7.png",
+        "center": [
+          292,
+          292
+        ]
+      },
+      {
+        "name": "pixil-gif-drawing(1)8",
+        "file": "explode/07_pixil-gif-drawing_1_8.png",
+        "center": [
+          360,
+          315
+        ]
+      },
+      {
+        "name": "pixil-gif-drawing(1)9",
+        "file": "explode/08_pixil-gif-drawing_1_9.png",
+        "center": [
+          360,
+          273
+        ]
+      },
+      {
+        "name": "pixil-gif-drawing(1)11",
+        "file": "explode/09_pixil-gif-drawing_1_11.png",
+        "center": [
+          360,
+          338
+        ]
+      },
+      {
+        "name": "pixil-gif-drawing(1)12",
+        "file": "explode/10_pixil-gif-drawing_1_12.png",
+        "center": [
+          360,
+          331
+        ]
+      },
+      {
+        "name": "pixil-gif-drawing(1)13",
+        "file": "explode/11_pixil-gif-drawing_1_13.png",
+        "center": [
+          360,
+          360
+        ]
+      },
+      {
+        "name": "pixil-gif-drawing(1)14",
+        "file": "explode/12_pixil-gif-drawing_1_14.png",
+        "center": [
+          360,
+          360
+        ]
+      },
+      {
+        "name": "pixil-gif-drawing(1)15",
+        "file": "explode/13_pixil-gif-drawing_1_15.png",
+        "center": [
+          407,
+          360
+        ]
+      },
+      {
+        "name": "pixil-gif-drawing(1)16",
+        "file": "explode/14_pixil-gif-drawing_1_16.png",
+        "center": [
+          360,
+          360
+        ]
+      },
+      {
+        "name": "pixil-gif-drawing(1)17",
+        "file": "explode/15_pixil-gif-drawing_1_17.png",
+        "center": [
+          225,
+          247
+        ]
+      },
+      {
+        "name": "pixil-gif-drawing(1)18",
+        "file": "explode/16_pixil-gif-drawing_1_18.png",
+        "center": [
+          67,
+          112
+        ]
+      },
+      {
+        "name": "pixil-gif-drawing(1)19",
+        "file": "explode/17_pixil-gif-drawing_1_19.png",
+        "center": [
+          45,
+          67
+        ]
+      },
+      {
+        "name": "pixil-gif-drawing(1)20",
+        "file": "explode/18_pixil-gif-drawing_1_20.png",
+        "center": [
+          67,
+          112
+        ]
+      },
+      {
+        "name": "pixil-gif-drawing(1)21",
+        "file": "explode/19_pixil-gif-drawing_1_21.png",
+        "center": [
+          45,
+          67
+        ]
+      },
+      {
+        "name": "pixil-gif-drawing(1)22",
+        "file": "explode/20_pixil-gif-drawing_1_22.png",
+        "center": [
+          22,
+          45
+        ]
+      }
+    ],
+    "sounds": [
+      {
+        "name": "Gunshot 2",
+        "file": "explode/00_gunshot_2.wav"
+      }
+    ]
+  }
+}
