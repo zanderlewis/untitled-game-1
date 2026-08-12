@@ -66,7 +66,7 @@ class Laser:
     ) -> None:
         self.position = position.copy()
         self.previous = position.copy()
-        self.velocity = direction.normalize() * 640
+        self.velocity = direction.normalize() * 800
         self.life = 1.8
         self.alive = True
 
@@ -99,14 +99,17 @@ class Laser:
         pygame.draw.line(surface, (255, 225, 225), start, end, 2)
 
 
-def create_acid_spray(position: pygame.Vector2, facing: int) -> list[AcidGlob]:
+def create_acid_spray(
+    position: pygame.Vector2, aim: pygame.Vector2
+) -> list[AcidGlob]:
     rng = random.Random()
+    direction = aim if aim.length_squared() else pygame.Vector2(1, 0)
+    direction = direction.normalize()
     return [
         AcidGlob(
             position,
             pygame.Vector2(
-                facing * rng.uniform(320, 470),
-                rng.uniform(-145, 55),
+                * (direction.rotate(rng.uniform(-18, 18)) * rng.uniform(320, 470))
             ),
         )
         for _ in range(12)

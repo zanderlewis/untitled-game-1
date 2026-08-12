@@ -1,22 +1,17 @@
-"""Shared constants for the Pygame platformer."""
-
-# Physical window resolution.
 WIDTH = 1920
 HEIGHT = 1080
 
-# Visual scale of the game inside the window. For example, 1920x1080 at 2.0
-# renders a 960x540 game view and upscales it, preserving gameplay proportions.
-# Increase this to make the game appear larger; decrease it to see more world.
 GAME_SCALE = 2.0
 VIEW_WIDTH = max(1, round(WIDTH / GAME_SCALE))
 VIEW_HEIGHT = max(1, round(HEIGHT / GAME_SCALE))
 FPS = 60
 TITLE = "Untitled Game 1"
 
-DEBUG_MODE = True
+DEBUG_MODE = False
 
-# Grid size used by the standalone level_editor.py tool.
+# #   Level editor  #  #
 EDITOR_GRID_SIZE = 20
+########################
 
 SKY_TOP = (35, 55, 94)
 SKY_BOTTOM = (112, 169, 194)

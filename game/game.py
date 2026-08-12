@@ -81,7 +81,6 @@ class Game:
         self.lives = 3
         self.fall_count = 0
         self.last_fall_position: pygame.Vector2 | None = None
-        self.help_timer = 4.0
         self.max_frames = int(os.environ.get("GAME_MAX_FRAMES", "0"))
         self.frame_count = 0
 
@@ -118,20 +117,26 @@ class Game:
                     self.running = False
                 elif event.key in (pygame.K_SPACE, pygame.K_UP, pygame.K_w):
                     self.player.queue_jump()
-                elif event.key in (pygame.K_x, pygame.K_j):
-                    if self.player.attack():
-                        self.acid_globs.extend(
-                            create_acid_spray(
-                                self.player.muzzle_position, self.player.facing
-                            )
-                        )
-                        self.assets.play("acid")
                 elif event.key == pygame.K_r:
                     self.restart()
                 elif event.key == pygame.K_p:
                     self.paused = not self.paused
                 elif event.key == pygame.K_F3:
                     self.debug = not self.debug
+
+            if event.type == pygame.MOUSEBUTTONDOWN and event.button == 1:
+                if self.player.attack():
+                    mouse = pygame.Vector2(pygame.mouse.get_pos())
+                    mouse = pygame.Vector2(
+                        mouse.x * WIDTH / WINDOW_WIDTH,
+                        mouse.y * HEIGHT / WINDOW_HEIGHT,
+                    )
+                    aim = mouse + self.camera.position - self.player.muzzle_position
+                    self.player.facing = 1 if aim.x >= 0 else -1
+                    self.acid_globs.extend(
+                        create_acid_spray(self.player.muzzle_position, aim)
+                    )
+                    self.assets.play("acid")
 
     def restart(self) -> None:
         self.player.reset(self.level.spawn)
@@ -150,7 +155,6 @@ class Game:
     def update(self, dt: float) -> None:
         keys = pygame.key.get_pressed()
         self.player.update(dt, keys, self.level)
-        self.help_timer = max(0, self.help_timer - dt)
 
         for enemy in self.enemies:
             touched = enemy.update(dt, self.player, self.level)
@@ -307,16 +311,6 @@ class Game:
             WHITE,
         )
         self.screen.blit(text, (34, 32))
-
-        if self.help_timer > 0:
-            help_text = self.font.render(
-                "Move: A/D or arrows   Jump: Space   Attack: X   Debug: F3",
-                True,
-                WHITE,
-            )
-            background = help_text.get_rect(midbottom=(WIDTH // 2, HEIGHT - 18)).inflate(24, 14)
-            pygame.draw.rect(self.screen, (*INK, 210), background, border_radius=10)
-            self.screen.blit(help_text, help_text.get_rect(center=background.center))
 
         if not self.enemies:
             clear = self.large_font.render("FACTORY CLEAR!", True, (255, 221, 107))
